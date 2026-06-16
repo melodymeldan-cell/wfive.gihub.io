@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W5 Official</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+color:#fff;
+font-family:'Montserrat',sans-serif;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#0a0a0a;
+}
+
+.hero h1{
+font-size:120px;
+font-family:'Cinzel',serif;
+letter-spacing:10px;
+}
+
+.hero p{
+letter-spacing:4px;
+color:#ccc;
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+font-size:42px;
+margin-bottom:20px;
+font-family:'Cinzel',serif;
+}
+
+.text{
+line-height:1.8;
+color:#ccc;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+border:1px solid #222;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.order-btn{
+display:block;
+text-align:center;
+margin-top:15px;
+padding:12px;
+background:white;
+color:black;
+font-weight:bold;
+text-decoration:none;
+}
+
+.payment-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.payment-item{
+padding:20px;
+background:#111;
+border:1px solid #222;
+text-align:center;
+}
+
+.discount{
+background:#111;
+padding:40px;
+text-align:center;
+margin-top:50px;
+}
+
+.code{
+font-size:40px;
+font-weight:bold;
+letter-spacing:3px;
+margin:20px 0;
+}
+
+.contact-item{
+background:#111;
+padding:20px;
+margin-top:15px;
+border:1px solid #222;
+}
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid #222;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>W5</h1>
+
+<p>LIVE LOUD. STAY TRUE.</p>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section>
+
+<h2 class="title">ABOUT W5</h2>
+
+<p class="text">
+W5 adalah brand streetwear independen yang terinspirasi oleh kultur rock,
+kebebasan berekspresi, dan keberanian untuk menjadi diri sendiri.
+Pakaian kami bukan sekadar fashion,
+tetapi representasi karakter dan identitas.
+</p>
+
+</section>
+
+<!-- LOGO MEANING -->
+
+<section>
+
+<h2 class="title">THE MEANING OF W5</h2>
+
+<p class="text">
+Huruf W melambangkan Will, Work, dan Warrior Spirit.
+Angka 5 melambangkan loyalitas,
+akar, persaudaraan, dan perjalanan menuju tujuan yang lebih besar.
+</p>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section>
+
+<h2 class="title">FEATURED COLLECTION</h2>
+
+<div class="products">
+
+<div class="card">
+
+<img src="product1.jpg">
+
+<div class="card-content">
+
+<h3>W5 Oversized Tee</h3>
+
+<p class="price">Rp199.000</p>
+
+<a
+href="https://wa.me/6285143006891?text=Halo%20W5,%20saya%20ingin%20memesan%20W5%20Oversized%20Tee"
+class="order-btn">
+
+ORDER VIA WHATSAPP
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="product2.jpg">
+
+<div class="card-content">
+
+<h3>W5 Skull Tee</h3>
+
+<p class="price">Rp249.000</p>
+
+<a
+href="https://wa.me/6285143006891?text=Halo%20W5,%20saya%20ingin%20memesan%20W5%20Skull%20Tee"
+class="order-btn">
+
+ORDER VIA WHATSAPP
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAYMENT -->
+
+<section>
+
+<h2 class="title">PAYMENT METHODS</h2>
+
+<p class="text">
+Setelah melakukan pemesanan melalui WhatsApp,
+admin akan mengirimkan detail pembayaran.
+</p>
+
+<div class="payment-box">
+
+<div class="payment-item">QRIS</div>
+<div class="payment-item">DANA</div>
+<div class="payment-item">SeaBank</div>
+<div class="payment-item">Bank Transfer</div>
+
+</div>
+
+</section>
+
+<!-- DISCOUNT -->
+
+<section>
+
+<div class="discount">
+
+<h2>SPECIAL FOR YOU</h2>
+
+<div class="code">
+W5FAMILY10
+</div>
+
+<p>
+Diskon 10% untuk pembelian berikutnya.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section>
+
+<h2 class="title">CONNECT WITH US</h2>
+
+<div class="contact-item">
+Instagram : @wfive_official
+</div>
+
+<div class="contact-item">
+TikTok : @wfive_official
+</div>
+
+<div class="contact-item">
+WhatsApp : +62 851-4300-6891
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>W5</h2>
+
+<br>
+
+<p>
+LIVE LOUD. STAY TRUE.
+</p>
+
+<br>
+
+<p>
+WEAR THE STORY • REPRESENT THE MOVEMENT
+</p>
+
+<br>
+
+<p>
+© 2026 W5. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
